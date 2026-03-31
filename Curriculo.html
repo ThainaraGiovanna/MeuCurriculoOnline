@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo Pessoal Online</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        section {
+            margin-bottom: 25px;
+        }
+
+        section h2 {
+            margin-bottom: 10px;
+            color: #4a90e2;
+            font-size: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .item {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            margin-top: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <img src="https://via.placeholder.com/120" alt="Foto do candidato">
+        <div>
+            <h1>Thainara Giovanna Santos</h1>
+            <p>Estudante | Futura profissional</p>
+        </div>
+    </header>
+
+    <section>
+        <h2>Sobre</h2>
+        <p>Sou uma pessoa dedicada, organizada e com vontade de aprender. Busco minha primeira oportunidade no mercado de trabalho para desenvolver minhas habilidades.</p>
+    </section>
+
+    <section>
+        <h2>Formação Acadêmica</h2>
+        <div class="grid">
+            <div class="item">
+                <strong>Ensino Médio</strong>
+                <p>Odilon Behrens</p>
+                <p>Conclusão: 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Experiência Profissional</h2>
+        <div class="grid">
+            <div class="item">
+                <strong>Sem experiência formal</strong>
+                <p>Disponível para primeira oportunidade</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Contato</h2>
+        <p>Email: thainaragiovannaa@gmail.com</p>
+        <p>Telefone: (34) 99912-1179</p>
+    </section>
+
+    <footer>
+        <p>© 2026 - Currículo Online</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
